@@ -31,7 +31,7 @@ public class LeakingConnectionsTest {
   @DBRider(dataSourceBeanName = "userDataSource")
   @TestPropertySource(
       properties =
-          "user.datasource.configuration.maximum-pool-size=3") // will fail if max pool-size < 3
+          "user.datasource.configuration.maximum-pool-size=2") // will fail if max pool-size < 3
   class UserDBTest {
     @Autowired public JdbcTemplate template;
 
